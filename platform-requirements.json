@@ -2,7 +2,7 @@
   "name": "Invokary Platform Requirements",
   "description": "Directory and registry requirements for MCP connectors and plugins on Claude, ChatGPT, Cursor and the Official MCP Registry, each with its sources, evidence label and the date it was last checked, and a dated log of platform changes.",
   "schemaVersion": "1.0.0",
-  "dateModified": "2026-10-04",
+  "dateModified": "2026-11-30",
   "url": "https://invokary.com/platforms",
   "license": {
     "name": "CC BY 4.0",
@@ -55,17 +55,17 @@
       "sources": [
         {
           "label": "Anthropic, September 25, 2026: Build plugins for Claude with the directory submission portal",
-          "url": "https://claude.com/blog/build-plugins-for-claude",
-          "accessed": "2026-10-04"
+          "url": "https://claude.com/resources/articles/build-plugins-for-claude",
+          "accessed": "2026-11-30"
         },
         {
           "label": "Claude docs: Publish to the directory",
           "url": "https://claude.com/docs/directory/publish",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.portal"
     },
@@ -84,27 +84,27 @@
       "sources": [
         {
           "label": "Anthropic, September 25, 2026: Build plugins for Claude with the directory submission portal",
-          "url": "https://claude.com/blog/build-plugins-for-claude",
-          "accessed": "2026-10-04"
+          "url": "https://claude.com/resources/articles/build-plugins-for-claude",
+          "accessed": "2026-11-30"
         },
         {
           "label": "Claude docs: Publish to the directory",
           "url": "https://claude.com/docs/directory/publish",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         },
         {
           "label": "Claude docs: Submit a connector to the directory",
           "url": "https://claude.com/docs/connectors/building/submission",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         },
         {
           "label": "Claude docs: Plugin pre-submission checklist",
           "url": "https://claude.com/docs/plugins/pre-submission-checklist",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.submission-paths"
     },
@@ -123,17 +123,17 @@
       "sources": [
         {
           "label": "Anthropic, September 25, 2026: Build plugins for Claude with the directory submission portal",
-          "url": "https://claude.com/blog/build-plugins-for-claude",
-          "accessed": "2026-10-04"
+          "url": "https://claude.com/resources/articles/build-plugins-for-claude",
+          "accessed": "2026-11-30"
         },
         {
           "label": "Claude docs: Publish to the directory",
           "url": "https://claude.com/docs/directory/publish",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.automated-checks"
     },
@@ -152,17 +152,17 @@
       "sources": [
         {
           "label": "Anthropic, September 25, 2026: Build plugins for Claude with the directory submission portal",
-          "url": "https://claude.com/blog/build-plugins-for-claude",
-          "accessed": "2026-10-04"
+          "url": "https://claude.com/resources/articles/build-plugins-for-claude",
+          "accessed": "2026-11-30"
         },
         {
           "label": "Claude docs: Track your directory submission",
           "url": "https://claude.com/docs/directory/submission-status",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.review-status"
     },
@@ -181,16 +181,16 @@
         {
           "label": "Claude docs: Submit your plugin",
           "url": "https://claude.com/docs/plugins/submit",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         },
         {
           "label": "Anthropic, September 25, 2026: Build plugins for Claude with the directory submission portal",
-          "url": "https://claude.com/blog/build-plugins-for-claude",
-          "accessed": "2026-10-04"
+          "url": "https://claude.com/resources/articles/build-plugins-for-claude",
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.publish-timing"
     },
@@ -203,23 +203,23 @@
       ],
       "category": "eligibility",
       "categoryLabel": "Who can submit",
-      "text": "Plugins and MCP connectors have the same submitter rules: Pro, Max, Team and Enterprise plans can submit; free accounts can't. On Team and Enterprise an Owner submits, and on Enterprise an Owner can also grant the Directory permission to other members.",
+      "text": "Plugins and MCP connectors have the same submitter rules: Pro, Max, Ultra, Team and Enterprise plans can submit; free accounts can't. On Team and Enterprise an Owner submits, and on Enterprise an Owner can also grant the Directory permission to other members.",
       "evidence": "V",
       "sourceKind": "official",
       "sources": [
         {
           "label": "Claude docs: Publish to the directory",
           "url": "https://claude.com/docs/directory/publish",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         },
         {
           "label": "Claude docs: Submit a connector to the directory",
           "url": "https://claude.com/docs/connectors/building/submission",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.eligibility"
     },
@@ -238,16 +238,16 @@
         {
           "label": "Claude docs: Connector verification",
           "url": "https://claude.com/docs/connectors/verification",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         },
         {
           "label": "Claude docs: Connector pre-submission checklist",
           "url": "https://claude.com/docs/connectors/building/review-criteria",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.tiers"
     },
@@ -265,12 +265,12 @@
       "sources": [
         {
           "label": "Anthropic, September 25, 2026: Build plugins for Claude with the directory submission portal",
-          "url": "https://claude.com/blog/build-plugins-for-claude",
-          "accessed": "2026-10-04"
+          "url": "https://claude.com/resources/articles/build-plugins-for-claude",
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.analytics"
     },
@@ -289,17 +289,17 @@
       "sources": [
         {
           "label": "Anthropic, September 25, 2026: Build plugins for Claude with the directory submission portal",
-          "url": "https://claude.com/blog/build-plugins-for-claude",
-          "accessed": "2026-10-04"
+          "url": "https://claude.com/resources/articles/build-plugins-for-claude",
+          "accessed": "2026-11-30"
         },
         {
           "label": "Claude docs: Submit a connector to the directory",
           "url": "https://claude.com/docs/connectors/building/submission",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.extensions"
     },
@@ -318,11 +318,11 @@
         {
           "label": "Claude docs: Authentication for connectors",
           "url": "https://claude.com/docs/connectors/building/authentication",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.auth-options"
     },
@@ -341,11 +341,11 @@
         {
           "label": "Claude docs: Connector pre-submission checklist",
           "url": "https://claude.com/docs/connectors/building/review-criteria",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.rule-annotations"
     },
@@ -364,11 +364,11 @@
         {
           "label": "Claude docs: Connector pre-submission checklist",
           "url": "https://claude.com/docs/connectors/building/review-criteria",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.rule-name-length"
     },
@@ -387,11 +387,11 @@
         {
           "label": "Claude docs: Connector pre-submission checklist",
           "url": "https://claude.com/docs/connectors/building/review-criteria",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.rule-descriptions"
     },
@@ -410,11 +410,11 @@
         {
           "label": "Claude docs: Connector pre-submission checklist",
           "url": "https://claude.com/docs/connectors/building/review-criteria",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.rule-split-tools"
     },
@@ -426,18 +426,28 @@
       ],
       "category": "rules",
       "categoryLabel": "Review rules",
-      "text": "A connector submission includes test credentials for a fully populated account.",
+      "text": "Connector submissions carry no credentials. If a connector that needs sign-in goes to Verified review, a reviewer emails to ask for test access to a sandbox account filled with sample data.",
       "evidence": "V",
       "sourceKind": "official",
       "sources": [
         {
           "label": "Claude docs: Connector pre-submission checklist",
           "url": "https://claude.com/docs/connectors/building/review-criteria",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
+        },
+        {
+          "label": "Claude docs: Submit a connector to the directory",
+          "url": "https://claude.com/docs/connectors/building/submission",
+          "accessed": "2026-11-30"
+        },
+        {
+          "label": "Claude docs: Test your connector",
+          "url": "https://claude.com/docs/connectors/building/testing",
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.rule-test-credentials"
     },
@@ -456,11 +466,11 @@
         {
           "label": "Claude docs: Publish to the directory",
           "url": "https://claude.com/docs/directory/publish",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/claude#claude.rule-first-submitter"
     },
@@ -480,11 +490,11 @@
         {
           "label": "OpenAI Developers: Submit plugins",
           "url": "https://developers.openai.com/plugins/deploy/submission",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/chatgpt#chatgpt.domain-token"
     },
@@ -504,11 +514,11 @@
         {
           "label": "OpenAI Developers: Submit plugins",
           "url": "https://developers.openai.com/plugins/deploy/submission",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/chatgpt#chatgpt.identity"
     },
@@ -521,18 +531,18 @@
       ],
       "category": "eligibility",
       "categoryLabel": "Who can submit",
-      "text": "The submitter has Apps Management write access.",
+      "text": "Organization owners can submit. Other members need Apps Management write access, which an owner grants.",
       "evidence": "V",
       "sourceKind": "official",
       "sources": [
         {
           "label": "OpenAI Developers: Submit plugins",
           "url": "https://developers.openai.com/plugins/deploy/submission",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/chatgpt#chatgpt.apps-management"
     },
@@ -552,16 +562,16 @@
         {
           "label": "OpenAI Developers: Plugin submission errors",
           "url": "https://developers.openai.com/plugins/deploy/submission-errors",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         },
         {
           "label": "OpenAI Developers: Submit plugins",
           "url": "https://developers.openai.com/plugins/deploy/submission",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/chatgpt#chatgpt.test-cases"
     },
@@ -581,11 +591,11 @@
         {
           "label": "OpenAI Developers: Plugin submission errors",
           "url": "https://developers.openai.com/plugins/deploy/submission-errors",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/chatgpt#chatgpt.demo"
     },
@@ -605,16 +615,16 @@
         {
           "label": "OpenAI Developers: Submit plugins",
           "url": "https://developers.openai.com/plugins/deploy/submission",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         },
         {
           "label": "OpenAI Developers: Plugin submission errors",
           "url": "https://developers.openai.com/plugins/deploy/submission-errors",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/chatgpt#chatgpt.release-notes"
     },
@@ -634,11 +644,11 @@
         {
           "label": "OpenAI Developers: Submit plugins",
           "url": "https://developers.openai.com/plugins/deploy/submission",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/chatgpt#chatgpt.listing-urls"
     },
@@ -658,11 +668,11 @@
         {
           "label": "OpenAI Developers: Submit plugins",
           "url": "https://developers.openai.com/plugins/deploy/submission",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/chatgpt#chatgpt.reviewer-credentials"
     },
@@ -682,16 +692,16 @@
         {
           "label": "OpenAI Developers: Plugin submission errors",
           "url": "https://developers.openai.com/plugins/deploy/submission-errors",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         },
         {
           "label": "OpenAI Developers: Remote MCP server review requirements",
           "url": "https://developers.openai.com/plugins/deploy/app-review",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/chatgpt#chatgpt.annotations"
     },
@@ -711,11 +721,11 @@
         {
           "label": "OpenAI Developers: Authentication",
           "url": "https://developers.openai.com/plugins/build/auth",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/chatgpt#chatgpt.userinfo"
     },
@@ -735,11 +745,11 @@
         {
           "label": "OpenAI Developers: Remote MCP server review requirements",
           "url": "https://developers.openai.com/plugins/deploy/app-review",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/chatgpt#chatgpt.eu-residency"
     },
@@ -759,16 +769,16 @@
         {
           "label": "OpenAI Developers: Submit plugins",
           "url": "https://developers.openai.com/plugins/deploy/submission",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         },
         {
           "label": "OpenAI Developers: Remote MCP server review requirements",
           "url": "https://developers.openai.com/plugins/deploy/app-review",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/chatgpt#chatgpt.codex"
     },
@@ -788,16 +798,16 @@
         {
           "label": "OpenAI Developers: Submit plugins",
           "url": "https://developers.openai.com/plugins/deploy/submission",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         },
         {
           "label": "OpenAI Developers: Remote MCP server review requirements",
           "url": "https://developers.openai.com/plugins/deploy/app-review",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/chatgpt#chatgpt.tool-refetch"
     },
@@ -816,16 +826,16 @@
         {
           "label": "Cursor Docs: Plugins reference",
           "url": "https://cursor.com/docs/reference/plugins",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         },
         {
           "label": "Cursor Docs: Plugins",
           "url": "https://cursor.com/docs/plugins",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/cursor#cursor.submission"
     },
@@ -844,16 +854,16 @@
         {
           "label": "Cursor Docs: Plugins",
           "url": "https://cursor.com/docs/plugins",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         },
         {
           "label": "Cursor Docs: Plugins reference",
           "url": "https://cursor.com/docs/reference/plugins",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/cursor#cursor.manifest"
     },
@@ -872,11 +882,11 @@
         {
           "label": "Cursor Marketplace Publisher Terms",
           "url": "https://cursor.com/marketplace-publisher-terms",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/cursor#cursor.licenses"
     },
@@ -895,11 +905,11 @@
         {
           "label": "Cursor Docs: Plugins",
           "url": "https://cursor.com/docs/plugins",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/cursor#cursor.team-marketplaces"
     },
@@ -918,11 +928,11 @@
         {
           "label": "MCP Registry: Publishing remote servers",
           "url": "https://modelcontextprotocol.io/registry/remote-servers",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/mcp-registry#mcp-registry.server-json"
     },
@@ -941,11 +951,11 @@
         {
           "label": "MCP Registry: How to authenticate when publishing",
           "url": "https://modelcontextprotocol.io/registry/authentication",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/mcp-registry#mcp-registry.namespace"
     },
@@ -964,16 +974,16 @@
         {
           "label": "MCP Registry: Publishing remote servers",
           "url": "https://modelcontextprotocol.io/registry/remote-servers",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         },
         {
           "label": "MCP Registry: How to authenticate when publishing",
           "url": "https://modelcontextprotocol.io/registry/authentication",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms/mcp-registry#mcp-registry.preview"
     },
@@ -990,16 +1000,16 @@
         {
           "label": "MCP blog, July 28, 2026: The 2026-07-28 specification",
           "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         },
         {
           "label": "MCP specification 2026-07-28: Key changes",
           "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
-          "accessed": "2026-10-04"
+          "accessed": "2026-11-30"
         }
       ],
       "status": "verified",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-11-30",
       "verifiedBy": "founder",
       "url": "https://invokary.com/platforms#ecosystem.mcp-2026-07-28"
     }
